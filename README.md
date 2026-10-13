@@ -4,9 +4,9 @@
 
 A julia package for numerically finding Unstable Periodic Orbits (UPOs) in dynamical systems.
 
-This library accompanies the study currently under review:
+This library accompanies the published journal article:
 
-Hamilton, O., Demaeyer, J., Crucifix, M. & Vannitsem, S. (2025) Using Unstable Periodic Orbits to Understand Blocking Behaviour in a Low Order Land-Atmosphere Model [under review] [https://arxiv.org/abs/2503.02808](https://arxiv.org/abs/2503.02808)
+Hamilton, O., Demaeyer, J., Crucifix, M. & Vannitsem, S. (2025) Using Unstable Periodic Orbits to Understand Blocking Behaviour in a Low Order Land-Atmosphere Model Chaos; 35 (8): 083126. [doi.org/10.1063/5.0268852](https://doi.org/10.21105/joss.08079)
 
 It is planned to improve this library and then add to [ChaosTools.jl](https://github.com/JuliaDynamics/ChaosTools.jl), see [issue 347](https://github.com/JuliaDynamics/ChaosTools.jl/issues/347).
 
